@@ -29,7 +29,11 @@ A **Mabuu Care** é uma empresa de tecnologia assistiva. Seu produto, o **Mabuu 
 
 Pedir água, avisar que algo dói ou dizer «minha vez» são ações do dia a dia. Uma prancha de Comunicação Aumentativa e Alternativa (CAA) dá à pessoa outra maneira de se expressar por meio de imagens, palavras e voz. A família pode adaptar o vocabulário ao cotidiano, e os adultos autorizados podem acompanhar o uso para entender em quais situações vale oferecer mais apoio.
 
-O projeto prioriza crianças que usam CAA em casa e na escola. A prancha também foi concebida para pessoas de outras idades com limitações de fala, inclusive de origem motora ou cognitiva.
+## Para quem é o Mabuu Fala?
+
+O Mabuu Fala foi pensado para **crianças e adultos que precisam de apoio para se comunicar**, incluindo **pessoas neurodivergentes**, como pessoas autistas que usam pouca ou nenhuma fala ou que precisam de outra forma de se expressar em certos momentos. Em casa e na escola, uma prancha com imagens familiares pode ajudar a escolher uma brincadeira, pedir uma pausa ou participar de uma conversa. As rotinas visuais ajudam a antecipar o que vem depois. [Referência sobre comunicação aumentativa e alternativa](https://www.asha.org/njc/aac/)
+
+A comunicação alternativa também pode apoiar pessoas com **paralisia cerebral**, **sequelas de AVC ou de traumatismo craniano**, **esclerose lateral amiotrófica (ELA)** ou **esclerose múltipla (EM)**, quando a condição afeta a fala ou o acesso aos meios de comunicação. O ponto de partida é o que cada pessoa quer comunicar e como ela consegue acessar a prancha no dia a dia. [Referência sobre CAA em diferentes condições](https://www.asha.org/Practice-Portal/Professional-Issues/Augmentative-and-Alternative-Communication/) · [Recursos de comunicação na esclerose múltipla](https://www.mssociety.org.uk/about-ms/signs-and-symptoms/speech/managing-speech-problems)
 
 ---
 
@@ -127,6 +131,8 @@ A leitura dos números ganha contexto quando a família ou o profissional conhec
 | **Resumo do avanço** | Propõe usar métricas de atividade e registros de sessões autorizados para preparar um rascunho de acompanhamento. O profissional revisa e decide o que compartilhar com a família. | Planejado. |
 
 ### Escolher com o olhar
+
+Quando tocar a tela é difícil por mobilidade reduzida, fraqueza ou fadiga, **o olhar pode ser uma forma de acessar a prancha**. Pense em alguém que quer dizer “preciso mudar de posição”, escolher o que beber ou continuar uma conversa. A proposta é permitir que a própria pessoa selecione a mensagem com os olhos e que o aparelho a fale em voz alta. Esse tipo de acesso é usado como recurso de comunicação alternativa, inclusive por algumas pessoas com ELA. A adequação depende dos movimentos que a pessoa consegue fazer com conforto e consistência. [Referência sobre comunicação e acesso ocular na ELA](https://www.als.org/navigating-als/living-with-als/therapies-care/augmentative-alternative-communication)
 
 O protótipo percorre quatro etapas: a câmera identifica a posição relativa do olhar, a calibração relaciona essa posição à tela, o app destaca uma região ampla e a pessoa confirma o cartão. Piscar duas vezes é uma das formas de confirmação. O responsável também pode configurar a permanência do olhar ou um fechamento prolongado dos olhos.
 
