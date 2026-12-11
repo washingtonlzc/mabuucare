@@ -15,7 +15,7 @@
 ![Fastify](https://img.shields.io/badge/Fastify-API-323330?style=for-the-badge&logo=fastify)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Dados-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-[Site oficial](https://mabuucare.com.br) · [Painel da família](https://painel.mabuucare.com.br)
+[Site oficial](https://mabuucare.com.br) · [Painel da família](https://painel.mabuucare.com.br) · [English](README.en.md)
 
 </div>
 
@@ -27,7 +27,16 @@ A **Mabuu Care** desenvolve tecnologia assistiva para comunicação aumentativa 
 
 ## Minha atuação
 
-Como cofundador, atuo na definição do produto, na arquitetura e no desenvolvimento full stack. Conduzo decisões sobre comunicação offline, acessibilidade, privacidade e permissões por vínculo, da experiência no aplicativo aos serviços que sustentam o Painel da família.
+Sou **Washington Campos, cofundador responsável por produto e engenharia**. Minha atuação vai da concepção do Mabuu Fala à estratégia de evolução da plataforma.
+
+- **Produto e validação.** Defino as jornadas de comunicação, rotinas e acompanhamento familiar. Priorizo o que entra no beta e o que precisa de validação antes de avançar, como a seleção pelo olhar.
+- **Arquitetura e desenvolvimento full stack.** Trabalho no aplicativo Flutter, no Painel da família em Next.js e nos serviços Fastify e PostgreSQL que conectam perfis, sincronização e acompanhamento.
+- **Decisões técnicas e estratégia.** Conduzo as escolhas de funcionamento offline, processamento local, coleta com consentimento e acesso por vínculo. Defino como essas decisões orientam a evolução dos ambientes profissional e institucional.
+
+## Validação do produto
+
+- **33 famílias participaram do beta fechado do Mabuu Fala no Android.** Esse número registra a participação no beta.
+- **Incubação no Tiradentes Innovation Center**, conforme o material institucional da Mabuu Care.
 
 ## Produto em imagens
 
@@ -121,6 +130,8 @@ No **Painel da família**, o responsável acompanha a atividade e administra a c
 ---
 
 ## Principais decisões de engenharia
+
+A [documentação técnica pública](docs/engenharia.md) reúne diagramas de sequência, registros de decisão arquitetural e um exemplo fictício de contrato OpenAPI.
 
 - **Comunicação offline desde a concepção.** Prancha, construção de frases, síntese de voz e SOS local funcionam sem conexão.
 - **Voz e câmera processadas no dispositivo.** A fala usa a síntese nativa, e o protótipo ocular analisa os quadros da câmera localmente para reduzir a exposição de dados.
