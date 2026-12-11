@@ -10,9 +10,9 @@ Uma plataforma para pessoas com necessidades complexas de comunicação expressa
 
 **A comunicação essencial é gratuita e funciona sem internet.**
 
-> **Estado do projeto**
->
-> Em desenvolvimento ativo. O Mabuu Fala está em teste fechado no Android. O painel familiar está em operação, e o acesso pelo olhar está em protótipo.
+**Papel de Washington Campos** · Cofundador, produto e engenharia<br>
+**Estado** · Android em teste fechado. iOS (iPhone e iPad) em desenvolvimento. Painel web da família em operação.<br>
+**Foco** · Comunicação Aumentativa e Alternativa (CAA), experiência móvel offline, privacidade desde a concepção e comunicação acessível.
 
 ![Flutter](https://img.shields.io/badge/Flutter-Aplicativo-027DFD?style=for-the-badge&logo=flutter)
 ![Next.js](https://img.shields.io/badge/Next.js-Painel-171717?style=for-the-badge&logo=nextdotjs)
@@ -106,6 +106,17 @@ No Flutter, os recursos se organizam em apresentação, domínio e dados. A sele
 
 ---
 
+## Principais decisões de engenharia
+
+- **Comunicação offline desde a concepção.** Prancha, construção de frases, síntese de voz e SOS local funcionam sem conexão.
+- **Voz e câmera processadas no dispositivo.** A fala usa a síntese nativa, e o protótipo ocular analisa os quadros da câmera localmente para reduzir a exposição de dados.
+- **Sincronização assíncrona.** Uma fila persistente no aparelho guarda os eventos autorizados até que haja conexão para enviá-los.
+- **Autorização por vínculo e finalidade.** O acesso considera o papel do adulto, sua relação com o perfil e o escopo em que atua.
+- **Separação entre conteúdo e acompanhamento.** A telemetria registra eventos de interação. Textos de frases, fotos dos cartões e imagens da câmera ficam fora desse fluxo.
+- **Comunicação essencial preservada após o fim do plano pago.** Os recursos adicionais seguem os limites do plano, e a pessoa continua usando a prancha e a voz para se comunicar.
+
+---
+
 ## Acompanhamento e indicadores
 
 Com a coleta autorizada, o aplicativo registra eventos de interação como sessões, cartões tocados, categorias abertas e frases faladas. Os eventos ficam em fila no aparelho até haver conexão. A API agrega a atividade por período e o painel apresenta indicadores ao adulto autorizado.
@@ -153,7 +164,7 @@ flowchart LR
 
 | Área | Tecnologias |
 |---|---|
-| Aplicativo e acessibilidade | Flutter · Dart · Riverpod · síntese de voz do dispositivo |
+| Aplicativo para Android e iOS | Flutter · Dart · Riverpod · síntese de voz do dispositivo |
 | Armazenamento e fila local | SQLite · Drift |
 | Painel web | Next.js · React · TypeScript · Tailwind CSS |
 | API e persistência | Node.js · Fastify · PostgreSQL |
