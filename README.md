@@ -6,12 +6,8 @@
 
 ### Comunicação aumentativa e alternativa para o dia a dia
 
-A **Mabuu Care** é uma empresa de tecnologia assistiva. Seu produto, o **Mabuu Fala**, ajuda pessoas com necessidades complexas de comunicação a expressar o que querem, precisam e sentem. O aplicativo transforma cartões em voz e reúne rotinas visuais e recursos de acessibilidade. O painel de usuários permite que as famílias acompanhem o uso e gerenciem a conta.
-
-**A comunicação essencial é gratuita e funciona sem internet.**
-
 **Papel de Washington Campos** · Cofundador, produto e engenharia<br>
-**Estado** · Android em teste fechado. iOS (iPhone e iPad) em desenvolvimento. Painel web da família em operação.<br>
+**Estado** · Android em teste fechado. iOS (iPhone e iPad) em desenvolvimento. Painel da família em operação.<br>
 **Foco** · Comunicação Aumentativa e Alternativa (CAA), experiência móvel offline, privacidade desde a concepção e comunicação acessível.
 
 ![Flutter](https://img.shields.io/badge/Flutter-Aplicativo-027DFD?style=for-the-badge&logo=flutter)
@@ -19,9 +15,31 @@ A **Mabuu Care** é uma empresa de tecnologia assistiva. Seu produto, o **Mabuu 
 ![Fastify](https://img.shields.io/badge/Fastify-API-323330?style=for-the-badge&logo=fastify)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Dados-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-[Site oficial](https://mabuucare.com.br) · [Painel de usuários](https://painel.mabuucare.com.br)
+[Site oficial](https://mabuucare.com.br) · [Painel da família](https://painel.mabuucare.com.br)
 
 </div>
+
+---
+
+## Em uma frase
+
+A **Mabuu Care** desenvolve tecnologia assistiva para comunicação aumentativa e alternativa (CAA). Seu aplicativo, o **Mabuu Fala**, permite que pessoas com necessidades complexas de comunicação usem cartões, frases e voz no próprio dispositivo, mesmo sem internet. As famílias podem personalizar a experiência e, com consentimento para a coleta de estatísticas, acompanhar o uso no **Painel da família**.
+
+## Minha atuação
+
+Como cofundador, atuo na definição do produto, na arquitetura e no desenvolvimento full stack. Conduzo decisões sobre comunicação offline, acessibilidade, privacidade e permissões por vínculo, da experiência no aplicativo aos serviços que sustentam o Painel da família.
+
+## Produto em imagens
+
+![Prancha do Mabuu Fala em um iPad com cartões ilustrados de fala rápida e barra de frase](capturas/prancha.webp)
+
+Capturas do aplicativo e do Painel da família em ambiente de demonstração, com perfis e métricas fictícios. As telas podem incluir recursos em desenvolvimento.
+
+| Experiência | Demonstração |
+|---|---|
+| **Prancha e montagem de frase** | [Prancha](capturas/prancha.webp) · [Montagem de frase](capturas/frase.webp) · [GIF da jornada no app](capturas/mabuu-fala.gif) |
+| **Rotinas visuais** | [Agenda de atividades](capturas/rotinas.webp) |
+| **Acompanhamento** | [Painel da família](capturas/painel-da-familia.webp) · [Modo acompanhante no app](capturas/acompanhante.webp) |
 
 ---
 
@@ -39,15 +57,19 @@ A comunicação alternativa também pode apoiar pessoas com **paralisia cerebral
 
 ## Principais recursos
 
+> **Legenda de status**<br>
+> ✅ Em operação · 🧪 Teste fechado · 🔬 Protótipo<br>
+> 🛠️ Em desenvolvimento ou com lançamento pendente · 🗺️ Planejado
+
 ### Aplicativo Mabuu Fala
 
 | Recurso | Como funciona | Situação |
 |---|---|---|
-| **Fala e conversa** | A pessoa toca cartões ilustrados, escolhe uma mensagem pronta ou monta uma frase. O aparelho fala em português, inglês ou espanhol. Fala rápida e cartões de ajuda dão acesso direto a mensagens frequentes. | Aplicativo Android em teste fechado |
-| **Prancha e personalização** | A família pode criar cartões com fotos, escolher o que aparece na prancha e ajustar tamanho, aparência e voz. Os modos Casa e Escola oferecem vocabulários adequados a cada ambiente. | Cartões próprios no app de teste. A nova prancheta e os modos Casa e Escola estão na linha principal de desenvolvimento |
-| **Rotinas** | Uma agenda visual mostra o que está acontecendo agora e o que vem depois. Atividades ilustradas de casa ou da escola permitem acompanhar a sequência do dia. | Agenda na linha principal. Interface com etapas, ações de concluir ou adiar e ajustes para celular e tablet em desenvolvimento |
-| **Escolher com o olhar** | Prancha acessível pela câmera frontal. A pessoa calibra o olhar, aponta para regiões amplas e confirma a seleção por piscada dupla, permanência do olhar ou fechamento prolongado dos olhos. | Protótipo no Mabuu Fala para Android, iPad e iPhone, com validação em dispositivos físicos pendente |
-| **Área do responsável e modo acompanhante** | O adulto pode personalizar a experiência, acompanhar o uso e, conforme o plano, convidar outras pessoas autorizadas. | Fluxos disponíveis no app em teste fechado |
+| **Fala e conversa** | A pessoa toca cartões ilustrados, escolhe uma mensagem pronta ou monta uma frase. O aparelho fala em português, inglês ou espanhol. Fala rápida e cartões de ajuda dão acesso direto a mensagens frequentes. | 🧪 Android |
+| **Prancha e personalização** | A família pode criar cartões com fotos, escolher o que aparece na prancha e ajustar tamanho, aparência e voz. Os modos Casa e Escola oferecem vocabulários adequados a cada ambiente. | 🧪 Cartões próprios · 🛠️ Nova prancheta e modos Casa e Escola |
+| **Rotinas** | Uma agenda visual mostra o que está acontecendo agora e o que vem depois. Atividades ilustradas de casa ou da escola permitem acompanhar a sequência do dia. | 🛠️ Agenda no código, com ajustes para celular e tablet |
+| **Escolher com o olhar** | Prancha acessível pela câmera frontal. A pessoa calibra o olhar, aponta para regiões amplas e confirma a seleção por piscada dupla, permanência do olhar ou fechamento prolongado dos olhos. | 🔬 Android, iPad e iPhone. Validação em aparelhos físicos pendente |
+| **Área do responsável e modo acompanhante** | O adulto pode personalizar a experiência, acompanhar o uso e, conforme o plano, convidar outras pessoas autorizadas. | 🧪 Android |
 
 A prancha, a montagem de frases, a voz do dispositivo e a emissão local das mensagens de SOS funcionam offline. Cadastro, sincronização e envio de avisos dependem de internet. Os avisos apoiam o acompanhamento cotidiano e devem ser tratados como sinalizações dentro do app.
 
@@ -57,29 +79,24 @@ A pessoa que se comunica usa o aplicativo. Os adultos acessam recursos conforme 
 
 | Nível | Experiência | Situação |
 |---|---|---|
-| **Família** | Acompanha o uso, gerencia perfil e conta e autoriza vínculos. No app, a Área do responsável permite personalizar a prancha. | Painel web em operação. Nova tela inicial com gráficos integrada ao código |
-| **Profissional** | Organiza carteira, sessões e metas. Com o aceite da família, vincula um atendido e publica orientações que a família pode ler e responder. | Implementado no app e na API, com lançamento pendente. Painel profissional web planejado |
-| **Escola** | Professor ou profissional de educação especial acompanha os alunos vinculados por turma e turno. A criança pode usar vocabulário e rotina escolar na prancha. | Recursos iniciais no código do app e da API. Painel institucional com unidades, turmas e equipe planejado |
-| **Clínica** | Compartilha a gestão da equipe, das carteiras de atendimento e das licenças, com acesso delimitado por vínculo. | Painel institucional planejado |
-| **Rede pública ou secretaria** | Administra implantação, unidades, cotas e licenças patrocinadas e acompanha indicadores agregados. | Planejado |
-| **Equipe Mabuu** | Oferece suporte e administra contas. Auditoria, contratos e gestão institucional fazem parte da evolução prevista. | Administração de contas em operação |
+| **Família** | Acompanha o uso, gerencia perfil e conta e autoriza vínculos. No app, a Área do responsável permite personalizar a prancha. | ✅ Painel da família · 🛠️ Nova tela inicial com gráficos integrada ao código |
+| **Profissional** | Organiza carteira, sessões e metas. Com o aceite da família, vincula um atendido e publica orientações que a família pode ler e responder. | 🛠️ App e API implementados, com lançamento pendente · 🗺️ Painel profissional |
+| **Escola** | Professor ou profissional de educação especial acompanha os alunos vinculados por turma e turno. A criança pode usar vocabulário e rotina escolar na prancha. | 🛠️ Recursos iniciais no app e na API · 🗺️ Painel escolar |
+| **Clínica** | Compartilha a gestão da equipe, das carteiras de atendimento e das licenças, com acesso delimitado por vínculo. | 🗺️ Painel da clínica |
+| **Rede pública ou secretaria** | Administra implantação, unidades, cotas e licenças patrocinadas e acompanha indicadores agregados. | 🗺️ Planejado |
+| **Equipe Mabuu** | Oferece suporte e administra contas. Auditoria, contratos e gestão institucional fazem parte da evolução prevista. | ✅ Administração de contas |
 
 O desenho do painel unificado prevê **uma conta com múltiplos contextos**, com permissões avaliadas em cada contexto. O perfil pode receber vínculos de família, escola e clínica, cada um com seu próprio escopo. A família autoriza o compartilhamento. O benefício de uma licença institucional dá acesso a recursos, enquanto o acesso a dados segue as regras de vínculo e finalidade.
 
-### Planos familiares e licenças
+### Planos e licenças
 
-| Plano | Comunicação essencial | Acompanhamento |
-|---|---|---|
-| **Free** | CAA, voz do aparelho e SOS local offline | Histórico de até 7 dias |
-| **Premium** | A mesma base essencial, com mais espaço para cartões próprios | Histórico de até 30 dias e convites para acompanhantes |
-
-A plataforma prevê teste de Premium de 7 dias por conta. A cobrança pelas lojas está pendente. A licença patrocinada para escolas, clínicas e redes faz parte do planejamento institucional. A comunicação essencial continua disponível quando um benefício expira.
+A comunicação essencial funciona offline nos planos Free e Premium. O Premium amplia os recursos de acompanhamento e personalização. O licenciamento institucional está planejado. [Site oficial da Mabuu Care](https://mabuucare.com.br)
 
 ---
 
 ## Arquitetura
 
-A plataforma da Mabuu Care é organizada em camadas. **A comunicação acontece no aparelho**, onde o Mabuu Fala carrega os cartões, monta frases e usa a voz do sistema. A API conecta o aplicativo ao painel web para sincronização de perfis, acompanhamento de uso e gestão de acesso.
+A plataforma da Mabuu Care é organizada em camadas. **A comunicação acontece no aparelho**, onde o Mabuu Fala carrega os cartões, monta frases e usa a voz do sistema. A API conecta o aplicativo ao Painel da família para sincronização de perfis, acompanhamento de uso e gestão de acesso.
 
 ```text
 ┌────────────────────────────────────────────────────────┐
@@ -99,7 +116,7 @@ A plataforma da Mabuu Care é organizada em camadas. **A comunicação acontece 
 
 No **Mabuu Fala**, cada recurso separa apresentação, regras de domínio e acesso a dados. A prancha e as rotinas usam armazenamento local. No protótipo **Escolher com o olhar**, a câmera fornece a entrada para selecionar cartões da mesma prancha.
 
-No **painel web**, a família acompanha a atividade e administra a conta. A **API Fastify** verifica sessões e permissões, processa eventos autorizados e acessa o PostgreSQL. O **site institucional** é servido de forma independente.
+No **Painel da família**, o responsável acompanha a atividade e administra a conta. A **API Fastify** verifica sessões e permissões, processa eventos autorizados e acessa o PostgreSQL. O **site institucional** é servido de forma independente.
 
 ---
 
@@ -126,9 +143,9 @@ A leitura dos números ganha contexto quando a família ou o profissional conhec
 
 | Frente | O que faz | Situação |
 |---|---|---|
-| **Escolher com o olhar** | Usa visão computacional no aparelho para estimar a região observada e selecionar cartões da prancha. | Protótipo implementado para Android, iPhone e iPad. Validação em aparelhos físicos pendente. |
-| **Voz do Aconchego** | Usa uma amostra de voz autorizada para gerar áudios dos cartões com uma voz familiar. O desenho prevê guardar os áudios gerados no aparelho para uso offline. | Integração parcial com ElevenLabs, desativada na versão atual. |
-| **Resumo do avanço** | Propõe usar métricas de atividade e registros de sessões autorizados para preparar um rascunho de acompanhamento. O profissional revisa e decide o que compartilhar com a família. | Planejado. |
+| **Escolher com o olhar** | Usa visão computacional no aparelho para estimar a região observada e selecionar cartões da prancha. | 🔬 Android, iPhone e iPad. Validação em aparelhos físicos pendente. |
+| **Voz do Aconchego** | Usa uma amostra de voz autorizada para gerar áudios dos cartões com uma voz familiar. O desenho prevê guardar os áudios gerados no aparelho para uso offline. | 🛠️ Integração parcial com ElevenLabs, desativada na versão atual. |
+| **Resumo do avanço** | Propõe usar métricas de atividade e registros de sessões autorizados para preparar um rascunho de acompanhamento. O profissional revisa e decide o que compartilhar com a família. | 🗺️ Planejado. |
 
 ### Escolher com o olhar
 
@@ -150,7 +167,7 @@ Personalizar → Comunicar e seguir rotinas → Acompanhar → Compartilhar orie
 
 1. **Personalizar.** O responsável escolhe o perfil, ajusta o vocabulário e acrescenta cartões com fotos do cotidiano.
 2. **Comunicar e seguir rotinas.** A pessoa seleciona cartões para pedir algo, expressar um sentimento ou montar uma frase. A agenda ilustra a atividade atual e as próximas etapas.
-3. **Acompanhar.** Quando há autorização para a coleta, a família consulta os indicadores agregados no app ou no painel.
+3. **Acompanhar.** Quando há autorização para a coleta, a família consulta os indicadores agregados no app ou no Painel da família.
 4. **Compartilhar orientações.** Na experiência profissional preparada para um próximo lançamento, a família aceita um vínculo e recebe orientações publicadas pelo profissional.
 5. **Ajustar.** A família usa a experiência em casa, na escola e nos atendimentos para adaptar cartões e preferências.
 
@@ -162,7 +179,7 @@ flowchart LR
     A -->|"Eventos autorizados"| C["Fila no aparelho"]
     C -->|"Quando houver conexão"| D["API Mabuu"]
     D --> E[("PostgreSQL")]
-    D -->|"Indicadores por perfil"| F["Painel familiar"]
+    D -->|"Indicadores por perfil"| F["Painel da família"]
 ```
 
 ---
@@ -186,14 +203,14 @@ flowchart LR
 - As estatísticas de uso têm autorização por perfil e trabalham com eventos de interação, sem o texto das frases ou as fotos dos cartões.
 - No protótipo ocular, os quadros da câmera são processados no próprio dispositivo.
 - O acesso à área do responsável no app tem proteção por PIN. App e painel usam sessões próprias, e o acesso a perfis é limitado ao escopo autorizado.
-- O painel oferece exportação e exclusão de conta. O site também disponibiliza o fluxo público de exclusão.
+- O Painel da família oferece exportação e exclusão de conta. O site também disponibiliza o fluxo público de exclusão.
 
 ---
 
 ## Roteiro de evolução
 
 - Validar a nova prancheta, a experiência de rotinas e a seleção pelo olhar em aparelhos físicos.
-- Publicar a área profissional já implementada e levar a carteira, as sessões, as metas e os vínculos ao painel web.
+- Publicar a área profissional já implementada e levar a carteira, as sessões, as metas e os vínculos ao futuro painel profissional.
 - Desenvolver o núcleo institucional, com organizações, papéis, permissões e licenças patrocinadas, para pilotos com escolas e posterior expansão a clínicas e redes públicas.
 - Evoluir a sincronização de pranchas e cartões entre dispositivos.
 - Avaliar a **Voz do Aconchego**, integração experimental de voz personalizada, e a geração de rascunhos de acompanhamento por IA, com revisão profissional antes de compartilhar.
