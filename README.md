@@ -75,34 +75,27 @@ A plataforma prevê teste de Premium de 7 dias por conta. A cobrança pelas loja
 
 ## Arquitetura
 
-O Mabuu Care reúne três interfaces de produto: o **Mabuu Fala**, o **painel web** e o **site institucional**. No aplicativo, a prancha, a voz e os ajustes essenciais ficam no dispositivo. A API é a fronteira entre os clientes e o banco de dados, e concentra as regras de acesso e sincronização.
+O Mabuu Care é organizado em camadas. **A comunicação acontece no aparelho**, onde o Mabuu Fala carrega os cartões, monta frases e usa a voz do sistema. A API conecta o aplicativo ao painel web para sincronização de perfis, acompanhamento de uso e gestão de acesso.
 
 ```text
-Mabuu Care
-├── Experiências
-│   ├── Mabuu Fala · aplicativo Flutter
-│   │   ├── Comunicação · pranchas, cartões, frases e SOS local
-│   │   ├── Rotinas · agenda visual de Casa e Escola
-│   │   ├── Acessibilidade · seleção pelo olhar em protótipo
-│   │   ├── Área do responsável e modo acompanhante
-│   │   └── No dispositivo · voz nativa, dados locais e fila de eventos
-│   ├── Painel web · Next.js
-│   │   ├── Família · visão geral, uso, perfil e conta
-│   │   ├── Equipe Mabuu · administração de contas
-│   │   └── Evolução planejada · profissional, escola, clínica e secretaria
-│   └── Site institucional · produto, parceiros e privacidade
-├── Serviços · API Fastify
-│   ├── Identidade, sessões e permissões
-│   ├── Perfis, vínculos e sincronização
-│   ├── Eventos de uso e indicadores de acompanhamento
-│   └── Carteira, sessões e metas · lançamento pendente
-└── Dados e operação
-    ├── PostgreSQL · acessado pela API
-    ├── Fila de e-mails e tarefas de retenção
-    └── Docker e Nginx · produção e homologação
+┌────────────────────────────────────────────────────────┐
+│                 Camada de apresentação                 │
+│   App Flutter · Painel Next.js · Site institucional    │
+├────────────────────────────────────────────────────────┤
+│                  Camada de aplicação                   │
+│    Voz no aparelho · Sincronização · Sessões na API    │
+├────────────────────────────────────────────────────────┤
+│             Camada de dados e integrações              │
+│  SQLite/Drift · PostgreSQL · Câmera e síntese de voz   │
+├────────────────────────────────────────────────────────┤
+│                   Camada de domínio                    │
+│     Cartões · Frases · Rotinas · Perfis e vínculos     │
+└────────────────────────────────────────────────────────┘
 ```
 
-No Flutter, os recursos se organizam em apresentação, domínio e dados. A seleção pelo olhar usa a câmera e o processamento local para acionar a mesma lógica de cartões da prancha. No backend, app e painel usam sessões próprias e passam pelas regras de autorização da API.
+No **Mabuu Fala**, cada recurso separa apresentação, regras de domínio e acesso a dados. A prancha e as rotinas usam armazenamento local. No protótipo **Escolher com o olhar**, a câmera fornece a entrada para selecionar cartões da mesma prancha.
+
+No **painel web**, a família acompanha a atividade e administra a conta. A **API Fastify** verifica sessões e permissões, processa eventos autorizados e acessa o PostgreSQL. O **site institucional** é servido de forma independente.
 
 ---
 
