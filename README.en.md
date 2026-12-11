@@ -56,7 +56,7 @@ AAC can also support people with cerebral palsy, stroke or traumatic brain injur
 |---|---|---|
 | **Communication board** | Illustrated cards, quick requests, phrase building and on-device speech in Portuguese, English and Spanish. | 🧪 Android · 🛠️ New board and Home/School modes |
 | **Visual routines** | An illustrated schedule shows the current activity and what's next. | 🛠️ Schedule implemented, with phone and tablet refinements underway |
-| **Eye-gaze access** | The camera estimates which part of the board the user is looking at. The user confirms a selection with a double blink, dwell or prolonged eye closure. | 🔬 Android, iPhone and iPad. Physical device validation pending |
+| **Eye-gaze access** | The camera estimates which part of the board the user is looking at. The user confirms a selection with a double blink, dwell or prolonged eye closure. | 🔬 Prototype for Android, iPhone and iPad, already used by participants on physical devices |
 | **Caregiver area and companion mode** | Caregivers personalize the board or follow activity from a companion device. | 🧪 Android |
 | **Family Dashboard** | View activity, manage profiles and manage the account. | ✅ In operation · 🛠️ Updated overview implemented |
 | **Professional and school workflows** | Manage caseloads and view relevant activity. Families authorize relationships and can receive guidance. | 🛠️ Initial app and API workflows awaiting release · 🗺️ Dedicated dashboards |
@@ -91,8 +91,8 @@ See the [public engineering notes (Portuguese)](docs/engenharia.md) for two sequ
 
 | Area | Approach | Status |
 |---|---|---|
-| **Eye-gaze access** | MediaPipe processes camera frames on-device to help select cards when touching the screen is difficult. | 🔬 Prototype |
-| **Familiar Voice (Voz do Aconchego)** | Generate card audio from an authorized voice sample, with offline playback in the proposed design. | 🛠️ Partial ElevenLabs integration. Disabled in the current version |
+| **Eye-gaze access** | MediaPipe processes camera frames on-device to help select cards when touching the screen is difficult. | 🔬 In use by participants on physical devices |
+| **Familiar Voice (Voz do Aconchego)** | Generate card audio from an authorized voice sample, with offline playback in the proposed design. | ✅ ElevenLabs integration enabled |
 | **Progress summaries** | Draft a summary from authorized activity and session records for a professional to review before sharing. | 🗺️ Planned |
 
 ## Privacy and security
@@ -104,11 +104,11 @@ See the [public engineering notes (Portuguese)](docs/engenharia.md) for two sequ
 
 ## Roadmap
 
-- Validate the revised communication board, visual routines and eye-gaze prototype on physical devices.
+- Refine the communication board, visual routines and eye-gaze access based on use on physical devices.
 - Release the initial professional workflows and extend them to a dedicated dashboard.
 - Develop organization-scoped roles, permissions and sponsored access for institutional pilots.
 - Improve synchronization for cards and communication boards across devices.
-- Evaluate familiar voice and AI-assisted progress summaries with human review.
+- Improve Familiar Voice and validate AI-assisted progress summaries with human review.
 
 ## About this repository
 

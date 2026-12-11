@@ -77,7 +77,7 @@ A comunicação alternativa também pode apoiar pessoas com **paralisia cerebral
 | **Fala e conversa** | A pessoa toca cartões ilustrados, escolhe uma mensagem pronta ou monta uma frase. O aparelho fala em português, inglês ou espanhol. Fala rápida e cartões de ajuda dão acesso direto a mensagens frequentes. | 🧪 Android |
 | **Prancha e personalização** | A família pode criar cartões com fotos, escolher o que aparece na prancha e ajustar tamanho, aparência e voz. Os modos Casa e Escola oferecem vocabulários adequados a cada ambiente. | 🧪 Cartões próprios · 🛠️ Nova prancheta e modos Casa e Escola |
 | **Rotinas** | Uma agenda visual mostra o que está acontecendo agora e o que vem depois. Atividades ilustradas de casa ou da escola permitem acompanhar a sequência do dia. | 🛠️ Agenda no código, com ajustes para celular e tablet |
-| **Escolher com o olhar** | Prancha acessível pela câmera frontal. A pessoa calibra o olhar, aponta para regiões amplas e confirma a seleção por piscada dupla, permanência do olhar ou fechamento prolongado dos olhos. | 🔬 Android, iPad e iPhone. Validação em aparelhos físicos pendente |
+| **Escolher com o olhar** | Prancha acessível pela câmera frontal. A pessoa calibra o olhar, aponta para regiões amplas e confirma a seleção por piscada dupla, permanência do olhar ou fechamento prolongado dos olhos. | 🔬 Protótipo para Android, iPhone e iPad, já em uso por participantes em aparelhos físicos |
 | **Área do responsável e modo acompanhante** | O adulto pode personalizar a experiência, acompanhar o uso e, conforme o plano, convidar outras pessoas autorizadas. | 🧪 Android |
 
 A prancha, a montagem de frases, a voz do dispositivo e a emissão local das mensagens de SOS funcionam offline. Cadastro, sincronização e envio de avisos dependem de internet. Os avisos apoiam o acompanhamento cotidiano e devem ser tratados como sinalizações dentro do app.
@@ -154,8 +154,8 @@ A leitura dos números ganha contexto quando a família ou o profissional conhec
 
 | Frente | O que faz | Situação |
 |---|---|---|
-| **Escolher com o olhar** | Usa visão computacional no aparelho para estimar a região observada e selecionar cartões da prancha. | 🔬 Android, iPhone e iPad. Validação em aparelhos físicos pendente. |
-| **Voz do Aconchego** | Usa uma amostra de voz autorizada para gerar áudios dos cartões com uma voz familiar. O desenho prevê guardar os áudios gerados no aparelho para uso offline. | 🛠️ Integração parcial com ElevenLabs, desativada na versão atual. |
+| **Escolher com o olhar** | Usa visão computacional no aparelho para estimar a região observada e selecionar cartões da prancha. | 🔬 Protótipo para Android, iPhone e iPad, já em uso por participantes em aparelhos físicos. |
+| **Voz do Aconchego** | Usa uma amostra de voz autorizada para gerar áudios dos cartões com uma voz familiar. O desenho prevê guardar os áudios gerados no aparelho para uso offline. | ✅ Integração com ElevenLabs ativada. |
 | **Resumo do avanço** | Propõe usar métricas de atividade e registros de sessões autorizados para preparar um rascunho de acompanhamento. O profissional revisa e decide o que compartilhar com a família. | 🗺️ Planejado. |
 
 ### Escolher com o olhar
@@ -220,11 +220,11 @@ flowchart LR
 
 ## Roteiro de evolução
 
-- Validar a nova prancheta, a experiência de rotinas e a seleção pelo olhar em aparelhos físicos.
+- Refinar a prancheta, as rotinas e a seleção pelo olhar com base no uso em aparelhos físicos.
 - Publicar a área profissional já implementada e levar a carteira, as sessões, as metas e os vínculos ao futuro painel profissional.
 - Desenvolver o núcleo institucional, com organizações, papéis, permissões e licenças patrocinadas, para pilotos com escolas e posterior expansão a clínicas e redes públicas.
 - Evoluir a sincronização de pranchas e cartões entre dispositivos.
-- Avaliar a **Voz do Aconchego**, integração experimental de voz personalizada, e a geração de rascunhos de acompanhamento por IA, com revisão profissional antes de compartilhar.
+- Evoluir a **Voz do Aconchego** e validar os rascunhos de acompanhamento por IA com revisão profissional antes do compartilhamento.
 
 ---
 
