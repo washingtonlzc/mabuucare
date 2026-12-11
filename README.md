@@ -86,7 +86,7 @@ O Mabuu Care é organizado em camadas. **A comunicação acontece no aparelho**,
 │    Voz no aparelho · Sincronização · Sessões na API    │
 ├────────────────────────────────────────────────────────┤
 │             Camada de dados e integrações              │
-│  SQLite/Drift · PostgreSQL · Câmera e síntese de voz   │
+│   SQLite/Drift · PostgreSQL · MediaPipe (protótipo)    │
 ├────────────────────────────────────────────────────────┤
 │                   Camada de domínio                    │
 │     Cartões · Frases · Rotinas · Perfis e vínculos     │
@@ -118,7 +118,15 @@ A leitura dos números ganha contexto quando a família ou o profissional conhec
 
 ---
 
-## Acesso pelo olhar
+## Inteligência artificial e visão computacional
+
+| Frente | O que faz | Situação |
+|---|---|---|
+| **Escolher com o olhar** | Usa visão computacional no aparelho para estimar a região observada e selecionar cartões da prancha. | Protótipo implementado para Android, iPhone e iPad. Validação em aparelhos físicos pendente. |
+| **Voz do Aconchego** | Usa uma amostra de voz autorizada para gerar áudios dos cartões com uma voz familiar. O desenho prevê guardar os áudios gerados no aparelho para uso offline. | Integração parcial com ElevenLabs, desativada na versão atual. |
+| **Resumo do avanço** | Propõe usar métricas de atividade e registros de sessões autorizados para preparar um rascunho de acompanhamento. O profissional revisa e decide o que compartilhar com a família. | Planejado. |
+
+### Escolher com o olhar
 
 O protótipo percorre quatro etapas: a câmera identifica a posição relativa do olhar, a calibração relaciona essa posição à tela, o app destaca uma região ampla e a pessoa confirma o cartão. Piscar duas vezes é uma das formas de confirmação. O responsável também pode configurar a permanência do olhar ou um fechamento prolongado dos olhos.
 
