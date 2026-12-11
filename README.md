@@ -6,7 +6,7 @@
 
 ### Comunicação aumentativa e alternativa para o dia a dia
 
-Uma plataforma para pessoas com necessidades complexas de comunicação expressarem o que querem, precisam e sentem. O **Mabuu Fala** transforma cartões em voz e reúne rotinas visuais e recursos de acesso. O **Mabuu Care** conecta esse aplicativo ao acompanhamento por famílias e à colaboração com profissionais e instituições.
+A **Mabuu Care** é uma empresa de tecnologia assistiva. Seu produto, o **Mabuu Fala**, ajuda pessoas com necessidades complexas de comunicação a expressar o que querem, precisam e sentem. O aplicativo transforma cartões em voz e reúne rotinas visuais e recursos de acessibilidade. O painel de usuários permite que as famílias acompanhem o uso e gerenciem a conta.
 
 **A comunicação essencial é gratuita e funciona sem internet.**
 
@@ -19,7 +19,7 @@ Uma plataforma para pessoas com necessidades complexas de comunicação expressa
 ![Fastify](https://img.shields.io/badge/Fastify-API-323330?style=for-the-badge&logo=fastify)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Dados-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-[Site oficial](https://mabuucare.com.br) · [Painel web](https://painel.mabuucare.com.br)
+[Site oficial](https://mabuucare.com.br) · [Painel de usuários](https://painel.mabuucare.com.br)
 
 </div>
 
@@ -75,7 +75,7 @@ A plataforma prevê teste de Premium de 7 dias por conta. A cobrança pelas loja
 
 ## Arquitetura
 
-O Mabuu Care é organizado em camadas. **A comunicação acontece no aparelho**, onde o Mabuu Fala carrega os cartões, monta frases e usa a voz do sistema. A API conecta o aplicativo ao painel web para sincronização de perfis, acompanhamento de uso e gestão de acesso.
+A plataforma da Mabuu Care é organizada em camadas. **A comunicação acontece no aparelho**, onde o Mabuu Fala carrega os cartões, monta frases e usa a voz do sistema. A API conecta o aplicativo ao painel web para sincronização de perfis, acompanhamento de uso e gestão de acesso.
 
 ```text
 ┌────────────────────────────────────────────────────────┐
@@ -196,6 +196,6 @@ flowchart LR
 
 ## Filosofia do repositório
 
-Este é o repositório público de apresentação do Mabuu Care, projeto do Universo Lab. Ele documenta o produto, a arquitetura em alto nível e o roteiro de evolução. A implementação fica em um repositório privado.
+Este é o repositório público de apresentação da Mabuu Care e do Mabuu Fala. Ele documenta o produto, a arquitetura em alto nível e o roteiro de evolução. A implementação fica em um repositório privado.
 
 *Panorama atualizado em 11 de dezembro de 2026.*
