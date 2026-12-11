@@ -10,6 +10,15 @@ Uma plataforma para pessoas com necessidades complexas de comunicação expressa
 
 **A comunicação essencial é gratuita e funciona sem internet.**
 
+> **Estado do projeto**
+>
+> Em desenvolvimento ativo. O Mabuu Fala está em teste fechado no Android. O painel familiar está em operação, e o acesso pelo olhar está em protótipo.
+
+![Flutter](https://img.shields.io/badge/Flutter-Aplicativo-027DFD?style=for-the-badge&logo=flutter)
+![Next.js](https://img.shields.io/badge/Next.js-Painel-171717?style=for-the-badge&logo=nextdotjs)
+![Fastify](https://img.shields.io/badge/Fastify-API-323330?style=for-the-badge&logo=fastify)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Dados-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
 [Site oficial](https://mabuucare.com.br) · [Painel web](https://painel.mabuucare.com.br)
 
 </div>
@@ -22,7 +31,11 @@ Pedir água, avisar que algo dói ou dizer «minha vez» são ações do dia a d
 
 O projeto prioriza crianças que usam CAA em casa e na escola. A prancha também foi concebida para pessoas de outras idades com limitações de fala, inclusive de origem motora ou cognitiva.
 
-## Aplicativo Mabuu Fala
+---
+
+## Principais recursos
+
+### Aplicativo Mabuu Fala
 
 | Recurso | Como funciona | Situação |
 |---|---|---|
@@ -34,7 +47,7 @@ O projeto prioriza crianças que usam CAA em casa e na escola. A prancha também
 
 A prancha, a montagem de frases, a voz do dispositivo e a emissão local das mensagens de SOS funcionam offline. Cadastro, sincronização e envio de avisos dependem de internet. Os avisos apoiam o acompanhamento cotidiano e devem ser tratados como sinalizações dentro do app.
 
-## Níveis de acesso e painéis
+### Níveis de acesso e painéis
 
 A pessoa que se comunica usa o aplicativo. Os adultos acessam recursos conforme seu papel, sua relação com a pessoa e a finalidade do acompanhamento.
 
@@ -58,26 +71,97 @@ O desenho do painel unificado prevê **uma conta com múltiplos contextos**, com
 
 A plataforma prevê teste de Premium de 7 dias por conta. A cobrança pelas lojas está pendente. A licença patrocinada para escolas, clínicas e redes faz parte do planejamento institucional. A comunicação essencial continua disponível quando um benefício expira.
 
+---
+
+## Arquitetura
+
+O Mabuu Care reúne três interfaces de produto: o **Mabuu Fala**, o **painel web** e o **site institucional**. No aplicativo, a prancha, a voz e os ajustes essenciais ficam no dispositivo. A API é a fronteira entre os clientes e o banco de dados, e concentra as regras de acesso e sincronização.
+
+```text
+Mabuu Care
+├── Experiências
+│   ├── Mabuu Fala · aplicativo Flutter
+│   │   ├── Comunicação · pranchas, cartões, frases e SOS local
+│   │   ├── Rotinas · agenda visual de Casa e Escola
+│   │   ├── Acessibilidade · seleção pelo olhar em protótipo
+│   │   ├── Área do responsável e modo acompanhante
+│   │   └── No dispositivo · voz nativa, dados locais e fila de eventos
+│   ├── Painel web · Next.js
+│   │   ├── Família · visão geral, uso, perfil e conta
+│   │   ├── Equipe Mabuu · administração de contas
+│   │   └── Evolução planejada · profissional, escola, clínica e secretaria
+│   └── Site institucional · produto, parceiros e privacidade
+├── Serviços · API Fastify
+│   ├── Identidade, sessões e permissões
+│   ├── Perfis, vínculos e sincronização
+│   ├── Eventos de uso e indicadores de acompanhamento
+│   └── Carteira, sessões e metas · lançamento pendente
+└── Dados e operação
+    ├── PostgreSQL · acessado pela API
+    ├── Fila de e-mails e tarefas de retenção
+    └── Docker e Nginx · produção e homologação
+```
+
+No Flutter, os recursos se organizam em apresentação, domínio e dados. A seleção pelo olhar usa a câmera e o processamento local para acionar a mesma lógica de cartões da prancha. No backend, app e painel usam sessões próprias e passam pelas regras de autorização da API.
+
+---
+
+## Acompanhamento e indicadores
+
+Com a coleta autorizada, o aplicativo registra eventos de interação como sessões, cartões tocados, categorias abertas e frases faladas. Os eventos ficam em fila no aparelho até haver conexão. A API agrega a atividade por período e o painel apresenta indicadores ao adulto autorizado.
+
+A leitura dos números ganha contexto quando a família ou o profissional conhece a rotina em que o app foi usado. Os indicadores medem **atividade no aplicativo**. A evolução prevista para o acesso institucional mantém o vínculo explícito e reserva à rede pública uma visão agregada.
+
+---
+
+## Acesso pelo olhar
+
+O protótipo percorre quatro etapas: a câmera identifica a posição relativa do olhar, a calibração relaciona essa posição à tela, o app destaca uma região ampla e a pessoa confirma o cartão. Piscar duas vezes é uma das formas de confirmação. O responsável também pode configurar a permanência do olhar ou um fechamento prolongado dos olhos.
+
+A câmera é usada localmente durante a sessão. A saída da seleção pode ser uma pasta, uma ação de navegação ou uma mensagem falada pela mesma síntese de voz do aplicativo.
+
+---
+
 ## Como funciona no dia a dia
 
-1. **Personalizar.** O responsável escolhe o perfil e ajusta cartões e preferências para o cotidiano.
-2. **Comunicar e acompanhar rotinas.** A pessoa usa a prancha para falar e consulta as próximas atividades quando a agenda está disponível.
-3. **Entender o uso.** Com a autorização de estatísticas, a família consulta agregados de atividade como dias de uso, sessões, cartões, categorias e frases faladas.
-4. **Colaborar.** Na experiência profissional já implementada para um próximo lançamento, a família aceita o vínculo e recebe orientações publicadas.
+```text
+Personalizar → Comunicar e seguir rotinas → Acompanhar → Compartilhar orientações
+     ↑                                                            │
+     └────────────────────── Ajustar com a família ────────────────┘
+```
 
-Indicadores descrevem a atividade no aplicativo. Sua interpretação precisa do contexto observado pela família ou pelo profissional.
+1. **Personalizar.** O responsável escolhe o perfil, ajusta o vocabulário e acrescenta cartões com fotos do cotidiano.
+2. **Comunicar e seguir rotinas.** A pessoa seleciona cartões para pedir algo, expressar um sentimento ou montar uma frase. A agenda ilustra a atividade atual e as próximas etapas.
+3. **Acompanhar.** Quando há autorização para a coleta, a família consulta os indicadores agregados no app ou no painel.
+4. **Compartilhar orientações.** Na experiência profissional preparada para um próximo lançamento, a família aceita um vínculo e recebe orientações publicadas pelo profissional.
+5. **Ajustar.** A família usa a experiência em casa, na escola e nos atendimentos para adaptar cartões e preferências.
 
-## Arquitetura e tecnologia
+### Fluxo dos dados
 
-| Camada | Tecnologia e responsabilidade |
+```mermaid
+flowchart LR
+    A["Mabuu Fala"] --> B["Prancha, Rotinas e voz local"]
+    A -->|"Eventos autorizados"| C["Fila no aparelho"]
+    C -->|"Quando houver conexão"| D["API Mabuu"]
+    D --> E[("PostgreSQL")]
+    D -->|"Indicadores por perfil"| F["Painel familiar"]
+```
+
+---
+
+## Tecnologias
+
+| Área | Tecnologias |
 |---|---|
-| **Aplicativo** | Flutter e Dart. Prancha, síntese de voz nativa e armazenamento local para a experiência offline |
-| **Painel web** | Next.js, React e TypeScript. Acompanhamento familiar e administração |
-| **Serviços e dados** | API Node.js com Fastify e PostgreSQL. Contas, perfis, vínculos, sincronização e agregação de eventos |
-| **Acesso ocular experimental** | MediaPipe no dispositivo. Estima a região observada e aciona os mesmos cartões da prancha |
-| **Site institucional** | Site estático em português, inglês e espanhol |
+| Aplicativo e acessibilidade | Flutter · Dart · Riverpod · síntese de voz do dispositivo |
+| Armazenamento e fila local | SQLite · Drift |
+| Painel web | Next.js · React · TypeScript · Tailwind CSS |
+| API e persistência | Node.js · Fastify · PostgreSQL |
+| Protótipo ocular | MediaPipe Face Landmarker · CameraX no Android · AVFoundation no iOS |
+| Contratos e infraestrutura | OpenAPI · Docker · Nginx · GitHub Actions |
+| Site institucional | HTML estático pré-renderizado em português, inglês e espanhol |
 
-A comunicação acontece no aparelho. Quando a coleta é autorizada, o app mantém os eventos de uso em uma fila local para envio quando houver conexão. A API valida o acesso aos dados associados ao perfil antes de servir o acompanhamento.
+---
 
 ## Privacidade e segurança
 
@@ -86,7 +170,9 @@ A comunicação acontece no aparelho. Quando a coleta é autorizada, o app mant�
 - O acesso à área do responsável no app tem proteção por PIN. App e painel usam sessões próprias, e o acesso a perfis é limitado ao escopo autorizado.
 - O painel oferece exportação e exclusão de conta. O site também disponibiliza o fluxo público de exclusão.
 
-## Próximas etapas
+---
+
+## Roteiro de evolução
 
 - Validar a nova prancheta, a experiência de rotinas e a seleção pelo olhar em aparelhos físicos.
 - Publicar a área profissional já implementada e levar a carteira, as sessões, as metas e os vínculos ao painel web.
@@ -94,7 +180,9 @@ A comunicação acontece no aparelho. Quando a coleta é autorizada, o app mant�
 - Evoluir a sincronização de pranchas e cartões entre dispositivos.
 - Avaliar a **Voz do Aconchego**, integração experimental de voz personalizada, e a geração de rascunhos de acompanhamento por IA, com revisão profissional antes de compartilhar.
 
-## Sobre este repositório
+---
+
+## Filosofia do repositório
 
 Este é o repositório público de apresentação do Mabuu Care, projeto do Universo Lab. Ele documenta o produto, a arquitetura em alto nível e o roteiro de evolução. A implementação fica em um repositório privado.
 
